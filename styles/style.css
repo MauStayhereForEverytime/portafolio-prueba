@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-primary: #22D4FD;
+    --color-secondary: #272727;
+    --color-text: #f6f6f6;  
+    --color-text-secondary: #000;
+    --color-border: #22D4FD;
+    --color-background: #000;
+    --color-hover: #272727;
+    --font-monserrat: 'Montserrat', sans-serif;
+    --font-krona: 'Krona One', sans-serif;
+    --font-size: 1.5rem;
+}
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    height: 100vh;
+    box-sizing: border-box;
+}
+strong {
+    color: var(--color-primary);
+}
+h1{
+    font-family: var(--font-krona);
+    font-size: 2.25rem;
+}
+.presentacion {
+    display: flex;
+    align-items: center;
+    padding: 5% 17%;
+    justify-content: space-between;
+    gap: 82px;
+}
+.contenido {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.parrafo {
+    font-family: var(--font-krona);
+    text-align: justify;
+    font-size: var(--font-size);
+    margin: 20px 0;
+}       
+.links {    
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+.vinculos {
+    font-family: var(--font-monserrat);
+    font-size: var(--font-size);
+    width: 50%;
+    text-align: center;
+    padding: 7%; 
+    border-radius: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-text);
+    border: 2px solid var(--color-border);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.vinculos:hover {
+    background-color: var(--color-hover);
+    transition: 0.3s;
+}
+.improve_h2 {
+    font-family: var(--font-krona);
+    font-size: var(--font-size);
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+.footer {
+    font-family: var(--font-monserrat);
+    font-size: var(--font-size);
+    padding: 24px 0;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-primary);
+    color: var(--color-text-secondary);
+    font-family: var(--font-krona);
+}
+.header {
+    padding: 2% 0% 0% 20%;
+}
+.nav {
+    display: flex;
+    gap: 80px;
+}
+.header_a {
+    font-family: var(--font-monserrat);
+    font-size: var(--font-size);
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-primary);
+}
+.imagendereferencia {
+  width: auto;
+}
+
+@media (max-width: 1200px){
+    .presentacion{
+        flex-direction: column-reverse;
+        
+    }
+    .header {
+    padding: 10%;
+}
+    .nav {
+    justify-content: center;
+    }
+    .contenido {
+        width: auto;
+    }
+}
